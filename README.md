@@ -31,18 +31,8 @@ pip install -r requirements.txt
 
 ## Datasets
 
-All 10 datasets are available on [Google Drive](https://drive.google.com/drive/folders/1jXJzWv-2gawuYN6rzD9815Pp8OwMOWNy?usp=drive_link).
-The repository includes [Spector](data/Spector.h5), so you can run the
-multi-omics example below without downloading any additional data.
+All 10 datasets are available for download from [Google Drive](https://drive.google.com/drive/folders/1jXJzWv-2gawuYN6rzD9815Pp8OwMOWNy?usp=drive_link). The [Spector](data/Spector.h5) dataset is already included in this repository. For other experiments, please place the downloaded files directly in the `data/` directory.
 
-For other experiments, place the downloaded files directly in `data/` and
-keep the filenames and capitalization shown below.
-
-| Data type | Files | Configurations |
-| --- | --- | --- |
-| RNA + ATAC | `Ma2020A.h5`, `Ma2020B.h5`, `PBMC.h5` | [Multi-omics](config/multiomics/) |
-| RNA + ADT | `Spleen.h5`, `Malt10x.h5`, `Inhouse.h5`, `BMNC.h5`, `Spector.h5` | [Multi-omics](config/multiomics/) |
-| Multi-view | `NUS-WIDE.mat`, `XMediaNet.mat` | [Multi-view](config/multiview/) |
 
 ## Configuration
 
