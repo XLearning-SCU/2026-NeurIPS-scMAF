@@ -14,9 +14,9 @@ venv/
 .vscode/
 .DS_Store
 
-# Datasets and experiment artifacts are not versioned.
-data/*
-!data/spector.h5
+# Only Spector is distributed with the code.
+/data/*
+!/data/Spector.h5
 outputs/*
 !outputs/.gitkeep
 log_dir/
@@ -29,7 +29,12 @@ checkpoints/
 *.log
 
 # Kept locally but not included in the public repository.
+/config-original/
+/data-original/
+/config/multiomics/template_rna_adt.yaml
+/config/multiomics/template_rna_atac.yaml
 /tests/
 /run.sh
+/run-origin.sh
 
 

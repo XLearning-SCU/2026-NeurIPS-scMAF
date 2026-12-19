@@ -73,7 +73,7 @@ def _parser() -> argparse.ArgumentParser:
         description="Train scMAF on paired multi-omics or generic multi-view data",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
-    parser.add_argument("-c", "--config", default="config/multiomics/10xmalt.yaml")
+    parser.add_argument("-c", "--config", default="config/multiomics/Malt10x.yaml")
     parser.add_argument(
         "--dataset-type", "--dataset_type", dest="dataset_type", choices=("multi_omics", "multi_view")
     )
@@ -124,7 +124,7 @@ def _parser() -> argparse.ArgumentParser:
 
 def parse_config(argv: Sequence[str] | None = None) -> argparse.Namespace:
     pre_parser = argparse.ArgumentParser(add_help=False)
-    pre_parser.add_argument("-c", "--config", default="config/multiomics/10xmalt.yaml")
+    pre_parser.add_argument("-c", "--config", default="config/multiomics/Malt10x.yaml")
     preliminary, _ = pre_parser.parse_known_args(argv)
     config_path = resolve_config_path(preliminary.config)
     loaded = yaml.safe_load(config_path.read_text(encoding="utf-8")) or {}

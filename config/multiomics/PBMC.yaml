@@ -1,6 +1,6 @@
 dataset_type: multi_omics
-dataset: pbmc-3k
-data_path: data/10X-pbmc-3k-peak.h5
+dataset: PBMC
+data_path: data/PBMC.h5
 view_keys: [X1, X2]
 label_key: Y
 data_type: [RNA, ATAC]

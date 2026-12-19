@@ -1,6 +1,6 @@
 dataset_type: multi_view
-dataset: NUSWIDE
-data_path: data/nuswide_deep_2_view.mat
+dataset: XMediaNet
+data_path: data/XMediaNet.mat
 view_keys: [Img, Txt]
 label_key: label
 data_norm: standard
@@ -18,7 +18,7 @@ sigma2: 2.0
 epochs: 400
 batch_size: 256
 print_every: 50
-lr: 0.0001
-seed: 1
+lr: 0.001
+seed: 42
 output_dir: outputs
 

@@ -29,6 +29,21 @@ pip install -r requirements.txt
 ```
 
 
+## Datasets
+
+All 10 datasets are available on [Google Drive](https://drive.google.com/drive/folders/1jXJzWv-2gawuYN6rzD9815Pp8OwMOWNy?usp=drive_link).
+The repository includes [Spector](data/Spector.h5), so you can run the
+multi-omics example below without downloading any additional data.
+
+For other experiments, place the downloaded files directly in `data/` and
+keep the filenames and capitalization shown below.
+
+| Data type | Files | Configurations |
+| --- | --- | --- |
+| RNA + ATAC | `Ma2020A.h5`, `Ma2020B.h5`, `PBMC.h5` | [Multi-omics](config/multiomics/) |
+| RNA + ADT | `Spleen.h5`, `Malt10x.h5`, `Inhouse.h5`, `BMNC.h5`, `Spector.h5` | [Multi-omics](config/multiomics/) |
+| Multi-view | `NUS-WIDE.mat`, `XMediaNet.mat` | [Multi-view](config/multiview/) |
+
 ## Configuration
 
 The hyperparameters and training options for all datasets used in the paper are provided as YAML configuration files in the `/config` directory.
@@ -39,20 +54,20 @@ The hyperparameters and training options for all datasets used in the paper are 
 Multi-omics example:
 
 ```bash
-python train.py --config config/multiomics/spector.yaml --device cuda:0
+python train.py --config config/multiomics/Spector.yaml --device cuda:0
 ```
 
 Multi-view examples:
 
 ```bash
-python train.py --config config/multiview/nuswide.yaml --device cuda:0
-python train.py --config config/multiview/xmedianet.yaml --device cuda:0
+python train.py --config config/multiview/NUS-WIDE.yaml --device cuda:0
+python train.py --config config/multiview/XMediaNet.yaml --device cuda:0
 ```
 
 Command-line options override YAML values. For example:
 
 ```bash
-python train.py --config config/multiomics/spector.yaml \
+python train.py --config config/multiomics/Spector.yaml \
   --epochs 400 --batch-size 256 --lr 1e-3 --runs 5 --device auto
 ```
 
@@ -62,14 +77,14 @@ fall back to CPU.
 To resume an interrupted run, pass its most recent checkpoint:
 
 ```bash
-python train.py --config config/multiomics/spector.yaml \
+python train.py --config config/multiomics/Spector.yaml \
   --device cuda:0 --resume outputs/EXPERIMENT/run_01/last.pt
 ```
 
 To load any saved checkpoint and run K-means evaluation without training:
 
 ```bash
-python train.py --config config/multiomics/spector.yaml \
+python train.py --config config/multiomics/Spector.yaml \
   --device cuda:0 --evaluate-checkpoint outputs/EXPERIMENT/best.pt
 ```
 

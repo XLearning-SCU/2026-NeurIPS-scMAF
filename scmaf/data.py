@@ -280,8 +280,8 @@ def _resolve_multiview_path(config: Any) -> Path:
         return path
     if path.is_dir():
         known_names = {
-            "NUSWIDE": "nuswide_deep_2_view.mat",
-            "XMediaNet": "xmedia_deep_2_view.mat",
+            "NUS-WIDE": "NUS-WIDE.mat",
+            "XMediaNet": "XMediaNet.mat",
             "umpc_food101": "umpc_food101.mat",
         }
         filename = getattr(config, "data_file", known_names.get(config.dataset))

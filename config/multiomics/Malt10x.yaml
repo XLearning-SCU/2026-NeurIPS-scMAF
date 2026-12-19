@@ -1,6 +1,6 @@
 dataset_type: multi_omics
-dataset: 10xmalt
-data_path: data/10xmalt.h5
+dataset: Malt10x
+data_path: data/Malt10x.h5
 view_keys: [X1, X2]
 label_key: Y
 data_type: [RNA, ADT]
