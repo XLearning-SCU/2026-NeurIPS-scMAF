@@ -84,10 +84,10 @@ python train.py --config config/multiomics/Spector.yaml \
 If you find this repository useful in your research, please consider citing:
 
 ```bibtex
-@article{fu2026scmaf,
+@inproceedings{fu2026scmaf,
   title={scMAF: Single-Cell Multi-Omics Clustering via Adaptive Modality Fusion},
   author={Fu, Jun and Lu, Yiding and Yang, Ruohong and Li, Yunfan and Peng, Xi},
-  journal={Advances in Neural Information Processing Systems},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
   year={2026}
 }
 ```
